@@ -20,6 +20,7 @@ The database is a PostgreSQL instance hosted on Neon.
 | Part | Host | Link |
 |---|---|---|
 | Frontend | GitHub Pages | https://ronnyy-kd.github.io/gridwatch-frontend/ |
+| Frontend | Render | https://gridwatch-frontend-9p5k.onrender.com |
 | Backend API | Render | https://gridwatch-backend-uld7.onrender.com |
 
 Note: the backend runs on Render's free plan and goes to sleep when idle. The first request after a quiet period can take up to about a minute while it wakes up.
